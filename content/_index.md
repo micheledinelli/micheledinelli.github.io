@@ -2,4 +2,7 @@
 title: Home
 ---
 
-I hold a Master of Science in Computer Science from University of Bologna and I am a teaching assistant for Algorithms and Data Structures and Cybersecurity Fundamentals courses. During the last couple of months I've started studying cryptography deeper for my master's thesis.
+I recently started a new position as Software Development Engineer at Amazon Web Services (AWS) in Dublin where I am working alongside [Cloudfront](https://aws.amazon.com/cloudfront/) team.
+\
+\
+I hold a Master Degree in Computer Science from Uniersity of Bologna where I have also been teaching assistant and research fellow.

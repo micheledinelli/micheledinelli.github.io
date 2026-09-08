@@ -4,15 +4,12 @@ title: "About"
 showMeta: false
 ---
 
-I obtained my master’s degree in Computer Science in March 2026. During my studies, I completed one year of full-time experience as a backend software developer and undertook an internship at an Italian scale-up company providing geo-distributed, S3-compatible storage solutions.
+I am currently a Software Developer Engineer at Amazon Web Services (AWS)
 
-During my master’s program, I served as a teaching assistant, primarily for the Data Structures and Algorithms course, and I spent one year as a research fellow.
+I obtained my master's degree in Computer Science in March 2026. During my studies, I completed one year of full-time experience as a software engineer at CINECA and undertook an internship at Cubbit an Italian scale-up company providing geo-distributed, S3-compatible storage solutions.
 
-The courses I enjoyed the most are Data Structures and Algorithms, Cryptography, and Emerging Programming Paradigms. I also developed a strong interest in the theoretical foundations of computer science, particularly type theory, logic, and category theory.
+During my master's program, I served as a teaching assistant, primarily for the Data Structures and Algorithms course, and I spent one year as a research fellow.
 
-I place considerable importance on the practical application of concepts, in line with the
-saying attributed to Xunxi: “I hear and I forget. I see and I remember. I do and I understand.”
-
-Outside of my academic and professional activities, I am a runner and enjoy sports more generally. I also read manga and pursue both technical and non-technical learning. In my free time, I play chess and guitar, write software, and read books
+Outside of professional activities, I enjoy running and sports in general. I read manga (One Piece is currently my second full time job), I play chess and occasionally guitar. I try to learn more and more how to write good software and I read books about it. I like to watch sports and tv series. I am fan of The Office, The Big Bang Theory and Friends.
 
 I may post sometimes about what I do on the [blog](/blog) section.
